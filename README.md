@@ -5,7 +5,6 @@
 <p>
   <a href="https://antonyperez.com"><img src="https://img.shields.io/badge/portfolio-antonyperez.com-5B8CFF?style=for-the-badge&labelColor=0B1120" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/antonyperez-swe"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
-  <a href="mailto:antonyperez0@yahoo.com"><img src="https://img.shields.io/badge/email-reach_me-9D7CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0B1120" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Fremont,_CA-SF_Bay_Area-3DDC97?style=for-the-badge&labelColor=0B1120" alt="Location" />
 </p>
 
@@ -39,6 +38,7 @@ const antony = {
   role:     "Software Engineer",
   based:    "Fremont, CA (SF Bay Area)",
   degree:   "B.S. Computer Science, WGU (May 2026)",
+  next:     "M.S. Computer Science, Georgia Tech OMSCS (starting Spring 2027)",
   certs:    ["ITIL Foundation", "Linux Foundations"],
   building: ["in-browser compilers (WebAssembly)", "on-device ML", "desktop apps", "game companion PWAs", "a GitOps k8s cluster"],
   motto:    "Documented. Tested. Deployed.",
@@ -179,6 +179,7 @@ Executed electrical, photometric, and thermal qualification testing on commercia
 
 ## 🎓 Education & Certifications
 
+- **Georgia Institute of Technology (OMSCS)** · M.S., Computer Science *(starting Spring 2027)*
 - **Western Governors University** · B.S., Computer Science *(May 2026)*
 - **Multiverse Bootcamp** · Computer Software Engineering *(Sept 2024 – Sept 2025)*
 - **Axelos ITIL Foundation Certificate** *(Mar 2026)*
@@ -192,7 +193,6 @@ Executed electrical, photometric, and thermal qualification testing on commercia
 
 [![Portfolio](https://img.shields.io/badge/antonyperez.com-5B8CFF?style=for-the-badge&labelColor=0B1120)](https://antonyperez.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120)](https://linkedin.com/in/antonyperez-swe)
-[![Email](https://img.shields.io/badge/antonyperez0@yahoo.com-9D7CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0B1120)](mailto:antonyperez0@yahoo.com)
 
 <br/>
 
