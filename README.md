@@ -5,7 +5,6 @@
 <p>
   <a href="https://antonyperez.com"><img src="https://img.shields.io/badge/portfolio-antonyperez.com-5B8CFF?style=for-the-badge&labelColor=0B1120" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/antonyperez-swe"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
-  <a href="mailto:antonyperez0@yahoo.com"><img src="https://img.shields.io/badge/email-reach_me-9D7CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0B1120" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Fremont,_CA-SF_Bay_Area-3DDC97?style=for-the-badge&labelColor=0B1120" alt="Location" />
 </p>
 
@@ -26,7 +25,7 @@ shipped through CI, and a live multiplayer game. Every project carries its own a
 suite and is deployed by CI on every push. I also run a **bare-metal Kubernetes
 cluster**, managed entirely by GitOps.
 
-📈 My live sites drew **28,000+ unique visitors in the last 30 days** (Cloudflare, Oct 2026).
+📈 These are live sites with real visitors, not demos.
 
 Two years as a **technical writer** at Clover Network embedded with Agile engineering
 teams means my PRs, commit messages, and docs are the ones teammates actually want to read.
@@ -39,8 +38,9 @@ const antony = {
   role:     "Software Engineer",
   based:    "Fremont, CA (SF Bay Area)",
   degree:   "B.S. Computer Science, WGU (May 2026)",
+  next:     "M.S. Computer Science, Georgia Tech OMSCS (starting Spring 2027)",
   certs:    ["ITIL Foundation", "Linux Foundations"],
-  building: ["in-browser compilers (WebAssembly)", "on-device ML", "desktop apps", "a GitOps k8s cluster"],
+  building: ["in-browser compilers (WebAssembly)", "on-device ML", "desktop apps", "game companion PWAs", "a GitOps k8s cluster"],
   motto:    "Documented. Tested. Deployed.",
   status:   "open to SWE roles 🚀",
 };
@@ -51,8 +51,12 @@ const antony = {
 ## 🚀 What I'm working on
 
 - 🏟️ **The Arena series**, free sites for learning [C/C++](https://cpparena.com), [Java](https://javaarena.com), [Python](https://pythonarena.org), and [Rust](https://rustarena.app), where every exercise is compiled by a real compiler and every model solution is re-verified by CI before deploy.
-- 🤖 **[Job Autopilot](https://github.com/AntonyPerez0/job-autopilot-desktop)**, an Electron desktop app for macOS and Windows, shipping new releases through CI several times a week.
+  - **Java Arena:** Adopted for Dalhousie University's CSCI 1105 Introductory Programming course (Fall 2027).
+- 🤖 **[Job Autopilot](https://github.com/AntonyPerez0/job-autopilot-desktop)**, an Electron desktop app for macOS and Windows, with release builds for both produced by CI.
 - 🎮 **[Anomaly Grove](https://www.roblox.com/games/88948987401653/Anomaly-Grove)**, a live multiplayer Roblox game: 24k lines of strict-typed Luau, 240 tests, server-authoritative with session-locked saves.
+- 🚶 **[Walka](https://walka.dev)**, a free walking-pad companion for World of Warcraft: a Windows and Mac app plus a game addon. It listens to the treadmill over Bluetooth and files each walk's steps, miles and calories under the character you're playing. Early version.
+- ⚔️ **[BuildForge](https://antonyperez0.github.io/buildforge/)**, a second-screen PWA for Diablo IV and WoW: Forever with level-by-level build paths, a custom build forge, and a live guide index synced nightly. Works offline.
+- 🎛️ **[SortiePrep](https://sortieprep.com)**, a PWA cockpit procedure trainer for the DCS F-14B and F/A-18C: clickable cockpit views with the aircraft systems simulated underneath, so checklist steps confirm from aircraft state.
 - ☸️ A **bare-metal Kubernetes cluster** on immutable Talos Linux, reconciled from Git by FluxCD, with Falco runtime threat detection across eighteen self-hosted services.
 - ✍️ Keeping engineering and documentation in sync so developer experience doesn't rot.
 
@@ -123,25 +127,23 @@ const antony = {
 
 ## 📌 Featured Projects
 
-<sub>Visitor counts are Cloudflare unique visitors over the last 30 days, as of Oct 2026.</sub>
-
 | Project | What it is | Stack |
 |:--|:--|:--|
-| **🏟️ Arena series**<br/>[C/C++](https://cpparena.com) · [Java](https://javaarena.com) · [Python](https://pythonarena.org) · [Rust](https://rustarena.app)<br/><sub>code: [cpp](https://github.com/AntonyPerez0/cpp-arena) · [java](https://github.com/AntonyPerez0/Java-Arena) · [python](https://github.com/AntonyPerez0/pythonarena) · [rust](https://github.com/AntonyPerez0/RustArena)</sub> | Four free learn-to-code sites with real compilation in the browser: Clang 20 and javac 21 compiled to WebAssembly, CPython 3.14 via Pyodide, and the official Rust Playground. 48 to 65 modules each, drills, guided projects, and a Pro Track graded by GitHub Actions. CI compiles and runs every lesson solution and fails the build if any output is wrong. **RustArena: 7k+ visitors / 30 days.** | React · TypeScript · WebAssembly · Web Workers · CodeMirror · Playwright · axe-core |
-| **🎯 [CS2 Pro Configs](https://copyprosta.com)**<br/><sub>[code](https://github.com/AntonyPerez0/cs2-pro-configs)</sub> | Settings of 620+ Counter-Strike 2 pros as ready-to-paste console commands, with crosshairs converted to the CS2 system and a DPI-matched sensitivity calculator. A Python scraper in a weekly GitHub Actions job refreshes the data and prerenders a static page per player for search. **15k+ visitors / 30 days.** | Python · JavaScript · GitHub Actions · GitHub Pages |
+| **🏟️ Arena series**<br/>[C/C++](https://cpparena.com) · [Java](https://javaarena.com) · [Python](https://pythonarena.org) · [Rust](https://rustarena.app)<br/><sub>code: [cpp](https://github.com/AntonyPerez0/cpp-arena) · [java](https://github.com/AntonyPerez0/Java-Arena) · [python](https://github.com/AntonyPerez0/pythonarena) · [rust](https://github.com/AntonyPerez0/RustArena)</sub> | Four free learn-to-code sites with real compilation in the browser: Clang 20 and javac 21 compiled to WebAssembly, CPython 3.14 via Pyodide, and the official Rust Playground. 48 to 65 modules each, drills, guided projects, and a Pro Track graded by GitHub Actions. CI compiles and runs every lesson solution and fails the build if any output is wrong. | React · TypeScript · WebAssembly · Web Workers · CodeMirror · Playwright · axe-core |
+| **🎯 [CS2 Pro Configs](https://copyprosta.com)**<br/><sub>[code](https://github.com/AntonyPerez0/cs2-pro-configs)</sub> | Settings of 620+ Counter-Strike 2 pros as ready-to-paste console commands, with crosshairs converted to the CS2 system and a DPI-matched sensitivity calculator. A Python scraper in a weekly GitHub Actions job refreshes the data and prerenders a static page per player for search. | Python · JavaScript · GitHub Actions · GitHub Pages |
 | **🎮 [Anomaly Grove](https://www.roblox.com/games/88948987401653/Anomaly-Grove)**<br/><sub>[code](https://github.com/AntonyPerez0/anomaly-grove)</sub> | Live multiplayer Roblox tycoon game. ~24k lines across 142 modules, 240 automated tests, server-authoritative validation of every client request, schema-versioned saves with session locking, and an economy balanced by a 1,200-hour pacing simulation. | Luau (strict) · Selene · StyLua · Python |
 | **🤖 [Job Autopilot](https://github.com/AntonyPerez0/job-autopilot-desktop/releases/latest)**<br/><sub>[code](https://github.com/AntonyPerez0/job-autopilot-desktop)</sub> | Desktop app for macOS and Windows that finds matching jobs, builds a one-page resume for each from content the user approved, and fills in applications. Starts in dry run, never invents facts, never applies twice. Release builds for both platforms are produced by CI. | Electron · Playwright · Node.js · electron-builder |
 | **🕹️ [Spritespeak](https://antonyperez0.github.io/spritespeak/)**<br/><sub>[code](https://github.com/AntonyPerez0/spritespeak)</sub> | Learn a language by playing retro games. An in-browser emulator, live OCR of on-screen dialogue with a PaddleOCR PP-OCRv5 model in ONNX Runtime Web inside a Web Worker, translation, and spaced-repetition flashcards. Offline PWA, built to WCAG 2.2 AA. | onnxruntime-web · PaddleOCR · Tesseract.js · IndexedDB · Vite · Vitest · Playwright |
 | **☸️ [GitOps Home Lab](https://github.com/AntonyPerez0/homelab)** | Eighteen self-hosted services on single-node Kubernetes, immutable Talos host with no SSH, reconciled from Git every ten minutes with pruning. Falco eBPF threat detection, five HA PostgreSQL clusters, nightly verified backups. | Kubernetes · Talos · FluxCD · Kustomize · Falco · CloudNativePG · Prometheus · Grafana |
-| **🎛️ [SortiePrep](https://sortieprep.com)**<br/><sub>[code](https://github.com/AntonyPerez0/Interactive-F-14-startup-simulator)</sub> | Event-driven cockpit procedure trainer for the F-14B and F/A-18C. Engines, hydraulics, generators, bleed air, and INS alignment are modeled on an event bus, so 109 of 135 steps confirm from simulated aircraft state. Headless suites drive every checklist to completion. **1.5k+ visitors / 30 days.** | Vanilla JS ES modules · Service Worker · Cloudflare Pages Functions · D1 |
-| **📋 [Baseline Control](https://antonyperez0.github.io/baseline-control/)**<br/><sub>[code](https://github.com/AntonyPerez0/baseline-control)</sub> | Configuration-management training simulator built on ANSI/EIA-649. Generates scenarios across ten task types and grades them against derived answer keys, over a four-week career mode and forty lessons. | Vanilla JS · Service Worker · 175 automated checks · GitHub Actions |
+| **🎛️ [SortiePrep](https://sortieprep.com)**<br/><sub>[code](https://github.com/AntonyPerez0/Interactive-F-14-startup-simulator)</sub> | Event-driven cockpit procedure trainer for the F-14B and F/A-18C. Engines, hydraulics, generators, bleed air, and INS alignment are modeled on an event bus, so 109 of 135 steps confirm from simulated aircraft state. Headless suites drive every checklist to completion. | Vanilla JS ES modules · Service Worker · Cloudflare Pages Functions · D1 |
+| **📋 [Baseline Control](https://antonyperez0.github.io/baseline-control/)**<br/><sub>[code](https://github.com/AntonyPerez0/baseline-control)</sub> | Configuration-management training simulator built on ANSI/EIA-649. Generates scenarios across ten task types and grades them against derived answer keys, with a workplace career mode and forty lessons. | Vanilla JS · Service Worker · 175 automated checks · GitHub Actions |
 
 **More projects**
 
-- 📰 **[News Dashboard](https://newsdash.page)** ([code](https://github.com/AntonyPerez0/news-dashboard)): ambient headline wall for a second monitor, built to run unattended for weeks. React 18, strict TypeScript, Express, Vitest. *1.5k+ visitors / 30 days.*
-- ⚔️ **[BuildForge](https://antonyperez0.github.io/buildforge/)** ([code](https://github.com/AntonyPerez0/buildforge)): offline-capable PWA build companion for Diablo IV and WoW. Next.js, TypeScript, Tailwind, nightly data sync.
+- 📰 **[News Dashboard](https://newsdash.page)** ([code](https://github.com/AntonyPerez0/news-dashboard)): ambient headline wall for a second monitor, built to run unattended for weeks. React 18, strict TypeScript, Express, Vitest.
+- ⚔️ **[BuildForge](https://antonyperez0.github.io/buildforge/)** ([code](https://github.com/AntonyPerez0/buildforge)): offline-capable PWA build companion for Diablo IV and WoW: Forever. Next.js, TypeScript, Tailwind, nightly data sync.
 - 🧪 **[LabSim](https://antonyperez0.github.io/labsim/)** ([code](https://github.com/AntonyPerez0/labsim)): first-person 3D training simulator of an automation lab with procedural geometry. Three.js, React 19, zustand, Vitest, Playwright.
-- 🎨 **[Portfolio Site](https://antonyperez.com)** ([code](https://github.com/AntonyPerez0/Portfolio-site)): interactive 3D badge on a physics-simulated lanyard with progressive enhancement. React Three Fiber, Rapier, Vitest. *2k visitors / 30 days.*
+- 🎨 **[Portfolio Site](https://antonyperez.com)** ([code](https://github.com/AntonyPerez0/Portfolio-site)): interactive 3D badge on a physics-simulated lanyard with progressive enhancement. React Three Fiber, Rapier, Vitest.
 
 > 🔗 See them live, plus an interactive 3D physics badge, at **[antonyperez.com](https://antonyperez.com)**
 
@@ -177,6 +179,7 @@ Executed electrical, photometric, and thermal qualification testing on commercia
 
 ## 🎓 Education & Certifications
 
+- **Georgia Institute of Technology (OMSCS)** · M.S., Computer Science *(starting Spring 2027)*
 - **Western Governors University** · B.S., Computer Science *(May 2026)*
 - **Multiverse Bootcamp** · Computer Software Engineering *(Sept 2024 – Sept 2025)*
 - **Axelos ITIL Foundation Certificate** *(Mar 2026)*
@@ -190,7 +193,6 @@ Executed electrical, photometric, and thermal qualification testing on commercia
 
 [![Portfolio](https://img.shields.io/badge/antonyperez.com-5B8CFF?style=for-the-badge&labelColor=0B1120)](https://antonyperez.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120)](https://linkedin.com/in/antonyperez-swe)
-[![Email](https://img.shields.io/badge/antonyperez0@yahoo.com-9D7CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0B1120)](mailto:antonyperez0@yahoo.com)
 
 <br/>
 
